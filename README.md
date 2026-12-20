@@ -56,7 +56,7 @@ The features mentioned above have not yet been implemented. At present, this for
 
 ## Changelog
 
-* ## [Unversioned] - 2026-12-20
-* Project initialization. 
-* Analysis of the `josephrocca/OpenCharacters` and `markphaedrus/OpenCharacters` repositories completed. 
-* Decision made to continue development based on the `markphaedrus` fork.
+ * [Unversioned] - 2026-12-20
+   * Project initialization. 
+   * Analysis of the `josephrocca/OpenCharacters` and `markphaedrus/OpenCharacters` repositories completed. 
+   * Decision made to continue development based on the `markphaedrus` fork.
