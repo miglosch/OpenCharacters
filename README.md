@@ -2,13 +2,23 @@
 
 ![banner](https://user-images.githubusercontent.com/1167575/225629372-eb4de08a-ed62-4660-a83d-6e42a5c092d7.jpg)
 
-| ⟶ [**Try it!**](https://markphaedrus.github.io/OpenCharacters) ⟵ |
+| ⟶ [**Try it!**](https://miglosch.github.io/OpenCharacters) ⟵ |
 | :---: |
 | Similar to CharacterAI, but open source, and with much deeper character customization. |
 | [Joseph Rocca's Discord Server](https://discord.gg/5tkWXJFqPV) |
-| This is a fork of <https://github.com/josephrocca/OpenCharacters>. (More information at <https://github.com/josephrocca/OpenCharacters/issues/74>.) |
+| This is a fork of <https://github.com/markphaedrus/OpenCharacters> wich is a fork of <https://github.com/josephrocca/OpenCharacters>. (More information at <https://github.com/josephrocca/OpenCharacters/issues/74>.) |
 
-## Features of the fork
+## Planned features for this fork
+
+* A completely "local-first" configuration, while still allowing for the use of cloud-based solutions.
+* Support for uploading and storing character and user avatars.
+* Optional character progression/development for long-term chats.
+* "Perception" of location, time, and mood by the characters.
+* Image generation for the character's latest response (via local or cloud-based systems).
+
+The features mentioned above have not yet been implemented. At present, this fork is identical to the one by `markphaedrus`. (See the changelog at the end.)
+
+## Features of the fork of markphaedrus
 
 * Updated for compatibility with new OpenAI models.
 * The UI now displays pricing info for the various models. (*Caution:* This pricing info is manually updated. You should still regularly check your OpenAI account to make sure that everything's as expected.)
@@ -46,4 +56,7 @@
 
 ## Changelog
 
-At the moment, just the stuff mentioned in "Features of the fork" above.
+* ## [Unversioned] - 2026-12-20
+* Project initialization. 
+* Analysis of the `josephrocca/OpenCharacters` and `markphaedrus/OpenCharacters` repositories completed. 
+* Decision made to continue development based on the `markphaedrus` fork.
